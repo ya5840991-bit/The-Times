@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-white min-h-screen overflow-x-hidden;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .input-card {
+    @apply bg-[#111] border border-[#222] rounded-[24px] p-8 relative;
+  }
+  
+  .primary-button {
+    @apply bg-[#2563EB] text-white font-bold py-[18px] px-8 rounded-[12px] text-base tracking-[0.5px] transition-all active:scale-[0.98] hover:bg-[#1d4ed8];
+  }
+
+  .label-technical {
+    @apply font-mono text-[10px] uppercase text-[#555] mb-3 block;
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.loading-dots {
+  animation: pulse-soft 1.5s infinite;
+}
+
+
